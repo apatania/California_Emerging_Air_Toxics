@@ -45,6 +45,10 @@ Identify top stationary emitters of Ethylene Oxide (CAS: `75-21-8`) and Acrolein
 
 *Key Technical Insight:* Although STERIS Isomedix (San Diego) reports lower annual EtO emissions than Applied Medical (Irvine), its higher proportion of near-ground fugitive releases (`H = 3 m` vs. `10 m`) produces a higher peak ground-level concentration and cancer risk near the fenceline.
 
+### Emissions & Risk Summary Charts
+![County Emissions Summary](outputs/charts/county_emissions_summary.png)
+![Top EtO Facilities Risk](outputs/charts/top_eto_facilities_risk.png)
+
 ---
 
 ## 4. Model Limitations & Regulatory Next Steps
