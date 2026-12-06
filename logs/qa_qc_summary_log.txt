@@ -1,0 +1,19 @@
+==========================================================
+CALIFORNIA AIR TOXICS (EtO / ACROLEIN) QA/QC AUDIT LOG
+==========================================================
+Source File: data\raw\2024_ca.csv
+
+1. Total raw records in 2024_ca.csv: 3,361
+2. Records matching CA + EtO (75-21-8) or Acrolein (107-02-8): 11
+3. Records converted from Grams to Pounds: 0
+4. Records flagged for invalid/outside-CA coordinates (removed): 0
+5. Records flagged for zero fugitive/stack air emissions: 0
+6. Records assigned conservative screening stack heights (10m stack / 3m fugitive): 11
+7. Final clean records exported to data\processed\ca_eto_clean.csv: 11
+
+--- TOP 5 EMITTING FACILITIES (BY TOTAL AIR LBS/YR) ---
+  * GFP ETHANOL LLC DBA CALGREN RENEWABLE FUELS (PIXLEY, TULARE County) | Acrolein: 767.34 lbs/yr (0.011037 g/s)
+  * STERIGENICS-ONTARIO FACILITY (ONTARIO, SAN BERNARDINO County) | Ethylene Oxide: 612.00 lbs/yr (0.008803 g/s)
+  * APPLIED MEDICAL RESOURCES CORP (IRVINE, ORANGE County) | Ethylene Oxide: 143.24 lbs/yr (0.002060 g/s)
+  * STERIS ISOMEDIX SERVICES (SAN DIEGO, SAN DIEGO County) | Ethylene Oxide: 69.40 lbs/yr (0.000998 g/s)
+  * STERIGENICS US LLC LA 50TH (LOS ANGELES, LOS ANGELES County) | Ethylene Oxide: 43.00 lbs/yr (0.000618 g/s)

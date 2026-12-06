@@ -1,0 +1,9 @@
+pandas
+numpy
+geopandas
+scipy
+meteostat
+pygris
+folium
+matplotlib
+seaborn
